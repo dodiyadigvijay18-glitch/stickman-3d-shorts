@@ -7,7 +7,7 @@ export const TAKES: Take[] = [
     K(6.86, 'youngman', 'MCU', -12, 3, 40, {move: 'arc', dur: 0.9, push: 1.12})]},
   {name: 'zero_g', why: 'gravity drops to zero, reveal floating crowd and cars', keys: [
     K(R.zero_g, 'youngman', 'MS', 15, 4, 42, {push: 1.05}),
-    K(14.5, ['youngman', 'woman', 'oldman'], 'FS', -20, 10, 48, {move: 'arc', dur: 1.2, push: 1.06})]},
+    K(14.5, ['youngman', 'woman', 'magee'], 'FS', -20, 10, 48, {move: 'arc', dur: 1.2, push: 1.06})]},
   {name: 'float_up', why: 'rising higher above street', keys: [K(R.float_up, 'youngman', 'MS', 22, 12, 46, {push: 1.08})]},
   {name: 'wind', why: 'supersonic air rush', keys: [K(R.wind, ['youngman', 'woman'], 'MCU', -24, 6, 44, {push: 1.1})]},
   {name: 'twist', why: 'dramatic push-in before 6th second slam', keys: [K(R.twist, 'youngman', 'CU', 8, 10, 38, {push: 1.15})]},

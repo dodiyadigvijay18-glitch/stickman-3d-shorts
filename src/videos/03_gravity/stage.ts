@@ -25,7 +25,7 @@ export function stage(f: number): Stage {
     gaze: 'cam',
   });
   P.push({who: 'woman', p: [1.1, lift * 0.85, 7.8], act: t < 11.9 ? 'idle' : slamDone ? 'slump' : 'wave', expr: t < 11.9 ? 'happy' : 'shock', bg: true});
-  P.push({who: 'oldman', p: [-1.8, lift * 0.65, 8.1], act: t < 11.9 ? 'idle' : slamDone ? 'tired' : 'lookSide', expr: t < 11.9 ? 'neutral' : 'worried', bg: true});
+  P.push({who: 'magee', p: [-1.8, lift * 0.65, 8.1], act: t < 11.9 ? 'idle' : slamDone ? 'tired' : 'lookSide', expr: t < 11.9 ? 'neutral' : 'worried', bg: true});
   autoGaze(P, Mt);
   return {people: P, carts: [], extra: [], cars: K, meters: Mt, things: {}, clock: 12 + f / 30 / 120, nStoryCars: K.length};
 }
