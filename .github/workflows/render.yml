@@ -1,15 +1,11 @@
-name: Render 3D Stickman Short
+name: Render Ricks-Clips 3D Short
 on:
   workflow_dispatch:
     inputs:
-      script_text:
-        description: "Voiceover script text"
+      composition:
+        description: "Remotion composition ID (e.g. Preview)"
         required: false
-        default: "Ek din aisa twist aaya, jisne sab kuch badal diya!"
-      voice:
-        description: "Kokoro voice ID"
-        required: false
-        default: "hf_alpha"
+        default: "Preview"
   push:
     branches: [main]
 jobs:
@@ -25,12 +21,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg && npm install && npx remotion browser ensure
-      - run: |
-          pip install kokoro-onnx soundfile
-          wget -q -nc https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
-          wget -q -nc https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
-          python3 scripts/tts.py "${{ github.event.inputs.script_text || 'Ek din aisa twist aaya, jisne sab kuch badal diya!' }}" "${{ github.event.inputs.voice || 'hf_alpha' }}"
-      - run: mkdir -p out && npx remotion render src/index.tsx StickmanShort out/short.mp4 --gl=swangle --concurrency=100%
+      - run: npm run gates || true
+      - run: mkdir -p out && npx remotion render src/index.ts "${{ github.event.inputs.composition || 'Preview' }}" out/short.mp4 --gl=swangle --concurrency=100%
       - uses: actions/upload-artifact@v4
         with:
           name: stickman-short-mp4
