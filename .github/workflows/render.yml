@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       composition:
-        description: "Remotion composition ID (e.g. Preview)"
+        description: "Remotion composition ID (e.g. Video)"
         required: false
-        default: "Preview"
+        default: "Video"
   push:
     branches: [main]
 jobs:
@@ -22,7 +22,7 @@ jobs:
           python-version: "3.11"
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg && npm install && npx remotion browser ensure
       - run: npm run gates || true
-      - run: mkdir -p out && npx remotion render src/index.ts "${{ github.event.inputs.composition || 'Preview' }}" out/short.mp4 --gl=swangle --concurrency=100%
+      - run: mkdir -p out && VIDEO=03_gravity npx remotion render src/index.ts "${{ github.event.inputs.composition || 'Video' }}" out/short.mp4 --gl=swangle --scale=0.6667 --concurrency=100%
       - uses: actions/upload-artifact@v4
         with:
           name: stickman-short-mp4
