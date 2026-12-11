@@ -8,5 +8,5 @@ import type {Stage} from './stage';
 export const AUDIO: {voice: string | null; bed: string | null} = {voice: '03_gravity/voice.mp3', bed: null};
 export const useSetData = () => useMats();
 type P = {d: Mats; f: number; st: Stage; cam: THREE.Vector3; vel: (THREE.Vector3 | null)[]; tod: Tod};
-export const SetBefore: React.FC<P> = ({d, f, st, tod}) => (<><Set m={d} f={f} /><Town tod={tod} /><StreetClock hours={st.clock} />{st.cars.map((c, i) => <Car key={i} c={c} />)}</>);
+export const SetBefore: React.FC<P> = ({d, f, st, tod}) => (<><Town tod={tod} /><StreetClock hours={st.clock} />{st.cars.map((c, i) => <Car key={i} c={c} />)}</>);
 export const SetAfter: React.FC<P> = () => null;
