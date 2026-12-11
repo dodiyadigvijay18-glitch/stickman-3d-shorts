@@ -10,7 +10,7 @@ export const TAKES: Take[] = [
   {name: 'checkout', why: 'credit card tap and payment success', keys: [K(R.checkout, 'youngman', 'MS', 12, 5, 40, {push: 1.1})]},
   {name: 'owner', why: 'Sanmay becomes owner + webmaster alerts pop', keys: [K(R.owner, 'youngman', 'FS', -18, 6, 46, {push: 1.08})]},
   {name: 'cancel', why: 'order cancelled & $12 refund stamp', keys: [K(R.cancel, 'youngman', 'MCU', 10, 4, 38, {push: 1.12})]},
-  {name: 'reward', why: 'Google banker doubles charity reward', keys: [K(R.reward, ['youngman', 'banker'], 'FS', 14, 5, 44, {push: 1.08})]},
+  {name: 'reward', why: 'Google banker doubles charity reward', keys: [K(R.reward, ['youngman', 'goldman'], 'FS', 14, 5, 44, {push: 1.08})]},
 ];
 export const KICKS: Kick[] = [{t: 32.0, amp: 0.12, dur: 0.25}, {t: 46.2, amp: 0.18, dur: 0.35}];
 export const WHIPS: Whip[] = [];
