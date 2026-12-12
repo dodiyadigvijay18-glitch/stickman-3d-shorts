@@ -27,5 +27,6 @@ export function stage(f: number): Stage {
     P.push({id: 'magee', who: 'magee', p: [0.6, 0, 0.3], rot: 0.8, act: 'run', expr: 'surprised', talk: true, gaze: 'cam'});
     P.push({id: 'cop', who: 'cop', p: [-1.4, 0, -0.5], rot: 0.7, act: 'run', expr: 'angry', talk: false, gaze: 'magee'});
   }
-  return {people: autoGaze(P), carts: [], extra, cars: [], meters: [], things: {}, clock: f / 30, nStoryCars: 0};
+  autoGaze(P, []);
+  return {people: P, carts: [], extra, cars: [], meters: [], things: {}, clock: f / 30, nStoryCars: 0};
 }
