@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import type {Tod} from '../../engine/look/look';
 import {useMats, type Mats} from '../../engine/kits/grocery/store';
 import {shotAt, type Stage} from './stage';
+export const AUDIO: {voice: string | null; bed: string | null} = {voice: '06_victor_lustig/voice.wav', bed: null};
 export const useSetData = () => useMats();
 const useSignTex = (k: string, bg: string, fg: string, l1: string, l2: string) => useMemo(() => {
   const c = document.createElement('canvas'); c.width = 512; c.height = 256;
