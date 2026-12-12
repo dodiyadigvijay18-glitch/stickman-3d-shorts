@@ -27,15 +27,15 @@ export const TAKES: Take[] = [
     K(R.copilot, ['man', 'shopper2'], 'FS', -15, 8, 42, {track: 0, smooth: 0, push: 1.06, dof: 2}),
     K(R.copilot + 1.8, 'shopper2', 'MCU', 20, 6, 40, {move: 'arc', dur: 0.7, push: 1.10, dof: 2})]},
   {name: 'engine', why: 'red danger arc to spinning turbofan', keys: [
-    K(R.engine, 'jetEngine', 'WS', -35, 10, 44, {track: 0, smooth: 0, push: 1.12, dof: 2})]},
+    K(R.engine, 'prop:jetEngine', 'WS', -35, 10, 44, {track: 0, smooth: 0, push: 1.12, dof: 2})]},
   {name: 'landing', why: 'Southampton runway emergency landing', keys: [
     K(R.landing, ['shopper2', 'man'], 'FS', 18, 8, 42, {track: 0, smooth: 0, push: 1.08, dof: 2}),
     K(R.landing + 2.2, ['woman', 'youngman'], 'WS', 22, 12, 46, {move: 'arc', dur: 0.7, push: 1.08, dof: 2})]},
   {name: 'hangar', why: 'night hangar wrong-bolt comparison', keys: [
     K(R.hangar, 'magee', 'FS', 20, 10, 44, {track: 0, smooth: 0, push: 1.08, dof: 2}),
-    K(R.hangar + 2.0, 'boltBench', 'MCU', 0, 14, 38, {move: 'push', dur: 0.8, push: 1.14, dof: 2})]},
+    K(R.hangar + 2.0, 'prop:boltBench', 'MCU', 0, 14, 38, {move: 'push', dur: 0.8, push: 1.14, dof: 2})]},
   {name: 'finale', why: 'miracle newspaper & triumphant crew', keys: [
-    K(R.finale, 'newspaper', 'MCU', 0, 6, 40, {track: 0, smooth: 0, push: 1.12, dof: 2}),
+    K(R.finale, 'prop:newspaper', 'MCU', 0, 6, 40, {track: 0, smooth: 0, push: 1.12, dof: 2}),
     K(R.finale + 2.2, ['cop', 'shopper2', 'man'], 'FS', 18, 8, 44, {move: 'arc', dur: 0.8, push: 1.08, dof: 2})]},
 ];
 export const KICKS: Kick[] = [
